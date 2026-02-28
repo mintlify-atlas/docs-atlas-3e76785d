@@ -1,0 +1,215 @@
+{
+  "projectType": "framework",
+  "projectName": "OpenFang",
+  "projectDescription": "Open-source Agent Operating System built in Rust with autonomous hands, 40 channels, and 16 security layers",
+  "theme": "aspen",
+  "primaryColor": "#FF6B35",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation",
+              "first-agent"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "architecture/overview",
+              "architecture/kernel",
+              "architecture/runtime",
+              "architecture/memory",
+              "architecture/security"
+            ]
+          },
+          {
+            "group": "Hands System",
+            "pages": [
+              "hands/overview",
+              "hands/researcher",
+              "hands/browser",
+              "hands/lead",
+              "hands/clip",
+              "hands/collector",
+              "hands/predictor",
+              "hands/twitter",
+              "hands/custom"
+            ]
+          },
+          {
+            "group": "Agent Templates",
+            "pages": [
+              "agents/overview",
+              "agents/bundled",
+              "agents/creating",
+              "agents/configuration",
+              "agents/workflows"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/channels",
+              "integrations/llm-providers",
+              "integrations/mcp",
+              "integrations/a2a",
+              "integrations/skills"
+            ]
+          },
+          {
+            "group": "CLI Reference",
+            "pages": [
+              "cli/overview",
+              "cli/daemon",
+              "cli/agent-commands",
+              "cli/hand-commands",
+              "cli/channel-commands",
+              "cli/config-commands"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/overview",
+              "configuration/providers",
+              "configuration/channels",
+              "configuration/security",
+              "configuration/advanced"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/agents",
+              "api/chat",
+              "api/memory",
+              "api/workflows",
+              "api/hands",
+              "api/channels",
+              "api/budget",
+              "api/network"
+            ]
+          },
+          {
+            "group": "OpenAI Compatible",
+            "pages": [
+              "api/openai-compat/overview",
+              "api/openai-compat/chat-completions",
+              "api/openai-compat/models"
+            ]
+          },
+          {
+            "group": "WebSocket & SSE",
+            "pages": [
+              "api/websocket",
+              "api/sse"
+            ]
+          },
+          {
+            "group": "Tools",
+            "pages": [
+              "api/tools/overview",
+              "api/tools/file-system",
+              "api/tools/web",
+              "api/tools/memory",
+              "api/tools/knowledge-graph",
+              "api/tools/scheduling",
+              "api/tools/browser"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Building Extensions",
+            "pages": [
+              "development/overview",
+              "development/custom-tools",
+              "development/custom-channels",
+              "development/custom-hands",
+              "development/custom-skills"
+            ]
+          },
+          {
+            "group": "Architecture Deep Dive",
+            "pages": [
+              "development/crate-structure",
+              "development/kernel-handle",
+              "development/wasm-sandbox",
+              "development/audit-trail",
+              "development/capability-system"
+            ]
+          },
+          {
+            "group": "Migration",
+            "pages": [
+              "migration/openclaw",
+              "migration/langchain",
+              "migration/autogpt"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/guidelines",
+              "contributing/code-style",
+              "contributing/testing",
+              "contributing/pull-requests"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "7 autonomous Hands (Researcher, Browser, Lead, Clip, Collector, Predictor, Twitter)",
+    "40 messaging channel adapters (Telegram, Discord, Slack, WhatsApp, etc.)",
+    "16-layer security system with WASM sandbox and Merkle audit trail",
+    "27 LLM providers with 123+ models and intelligent routing",
+    "53 built-in tools with MCP and A2A protocol support",
+    "Single ~32MB binary with sub-200ms cold start",
+    "OpenAI-compatible API with 140+ REST/WS/SSE endpoints",
+    "SQLite-backed memory with vector embeddings",
+    "Multi-agent workflows with branching and triggers",
+    "Tauri 2.0 native desktop app with system tray"
+  ],
+  "publicApiSurface": [
+    "openfang init",
+    "openfang start",
+    "openfang agent spawn <template>",
+    "openfang hand activate <hand>",
+    "openfang chat <agent>",
+    "openfang channel setup <platform>",
+    "POST /api/agents",
+    "POST /api/agents/{id}/message",
+    "GET /api/agents",
+    "POST /v1/chat/completions",
+    "GET /api/hands",
+    "POST /api/hands/{id}/activate",
+    "GET /api/channels",
+    "POST /api/workflows",
+    "GET /api/budget",
+    "POST /api/a2a/send",
+    "WebSocket /ws",
+    "SSE /sse/agents/{id}",
+    "KernelHandle trait",
+    "ChannelAdapter trait"
+  ]
+}
